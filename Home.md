@@ -1,6 +1,8 @@
 [Welcome to the d3 wiki!
 ](https://github.com/barionleg/d3/wiki/)
 
+gh-pages-old index2 3 4 to explore
+
 
 looking for MIKE BOSTOCK, to talk with him, so far he whear my parants/grand-parants work's "name" EKIM востОК.
 
