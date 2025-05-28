@@ -1,10 +1,12 @@
-[Welcome to the plot wiki!
-](https://github.com/barionleg/plot/)
+[Welcome to the plot wiki!](https://github.com/barionleg/plot/)
 
 https://github.com/observablehq/plot/search?l=html
 
 
 https://barionleg.github.io/plot/test/output/colorSchemesQuantitative.html
+
+![image](https://github.com/user-attachments/assets/94b99c16-6385-4099-b36d-1112dbade3d5)
+
 
 
 https://barionleg.github.io/plot/test/output/figcaption.html
