@@ -1,5 +1,5 @@
-Welcome to the plot wiki!
-
+[Welcome to the plot wiki!
+](https://github.com/barionleg/plot/)
 
 https://github.com/observablehq/plot/search?l=html
 
