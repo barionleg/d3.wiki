@@ -1,8 +1,14 @@
-[Welcome to the d3 wiki!
-](https://github.com/barionleg/d3/wiki/)
+[Welcome to the d3 wiki!](https://github.com/barionleg/d3/wiki/)
 
-gh-pages-old index2 3 4 to explore
 
+# brunch gh-pages-old index2 3 4 to explore
+
+https://barionleg.github.io/d3/talk/20111116/bundle.html
+
+
+<img width="759" height="539" alt="image" src="https://github.com/user-attachments/assets/3d5ba5c0-ffb1-4692-897c-32382d3aae66" />
+
+https://barionleg.github.io/d3/index.html
 
 looking for MIKE BOSTOCK, to talk with him, so far he whear my parants/grand-parants work's "name" EKIM востОК.
 
